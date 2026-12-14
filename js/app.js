@@ -66,7 +66,7 @@ const T = {
     shareTool: 'Share this tool', reset: 'Sample text',
     fbHint: 'Image downloaded. Facebook is opening, add the image to your post.',
     privacy: 'Your photos and text stay in your browser only.', consentA: 'By downloading or sharing you accept the ', consentL: 'terms of use', consentB: '. You are fully responsible for the card content.', tooBig: n => `That image is too large (max ${n}MB).`, badImg: 'That file could not be opened as an image.',
-    made: 'A free initiative by RichMedia', remove: 'Remove', ad: 'Advertisement', advertise: 'Advertise', policy: 'Terms & disclaimer', priv: 'Privacy', report: 'Report misuse',
+    made: '', remove: 'Remove', ad: 'Advertisement', advertise: 'Advertise', policy: 'Terms & disclaimer', priv: 'Privacy', report: 'Report misuse',
     g1: ['Choose who it is for', 'News page, business or personal: designs that fit your work come first.'],
     g2: ['Add a photo and type', 'Words inside *asterisks* get the accent colour. Drag the photo on the preview to move it.'],
     g3: ['Share or download', 'On mobile, "Share now" opens Facebook. Save your brand once and it loads next time.'],
